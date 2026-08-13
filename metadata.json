@@ -1,0 +1,6 @@
+{
+  "name": "SMART POINT SISWA",
+  "description": "Sistem Monitoring Poin & Kedisiplinan Siswa berbasis React, Vercel, dan Supabase PostgreSQL",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
